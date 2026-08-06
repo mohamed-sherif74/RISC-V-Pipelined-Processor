@@ -4,7 +4,6 @@
 This repository contains the complete RTL design and implementation of a **32-bit Pipelined RISC-V Processor** written in **Verilog HDL**. The processor follows the standard 5-stage pipeline architecture and includes advanced control mechanisms to handle data and control hazards efficiently.
 
 ## 🏗️ Architecture & Datapath
-> Drag and drop your Block Diagram or Datapath schematic image below:
 > 
 > ![RISC-V Architecture]<img width="1243" height="655" alt="c1c78da2-c588-4243-ba77-c965b2dab31d" src="https://github.com/user-attachments/assets/3acf67aa-187e-482e-b0ce-accc96f5dd0b" />
 
