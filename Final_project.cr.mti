@@ -1,0 +1,134 @@
+{C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Hazard_Detection_Unit.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Hazard_Detection_Unit.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Hazard_Detection_Unit
+
+Top level modules:
+	Hazard_Detection_Unit
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/MEM_WB.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/MEM_WB.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module MEM_WB
+
+Top level modules:
+	MEM_WB
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Predictor.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Predictor.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Branch_Predictor
+
+Top level modules:
+	Branch_Predictor
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/PC_Adder.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/PC_Adder.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module PC_Adder
+
+Top level modules:
+	PC_Adder
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU_Control.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU_Control.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ALU_Control
+
+Top level modules:
+	ALU_Control
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pipeline_tb.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pipeline_tb.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module pipeline_tb
+
+Top level modules:
+	pipeline_tb
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pc.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pc.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module pc
+
+Top level modules:
+	pc
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/EX_MEM.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/EX_MEM.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module EX_MEM
+
+Top level modules:
+	EX_MEM
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Unit.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Unit.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Branch_Unit
+
+Top level modules:
+	Branch_Unit
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Pipeline_Top.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Pipeline_Top.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Pipeline_Top
+
+Top level modules:
+	Pipeline_Top
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/control_unit.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/control_unit.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module control_unit
+
+Top level modules:
+	control_unit
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ID_EX.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ID_EX.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ID_EX
+
+Top level modules:
+	ID_EX
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Instruction_Memory.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Instruction_Memory.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Instruction_Memory
+
+Top level modules:
+	Instruction_Memory
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Data_Memory.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Data_Memory.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Data_Memory
+
+Top level modules:
+	Data_Memory
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Forwarding_Unit.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Forwarding_Unit.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Forwarding_Unit
+
+Top level modules:
+	Forwarding_Unit
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/IF_ID.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/IF_ID.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module IF_ID
+
+Top level modules:
+	IF_ID
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/register_file.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/register_file.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module register_file
+
+Top level modules:
+	register_file
+
+} {} {}} {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/immediate_generator.v} {1 {vlog -work work -vopt -stats=none {C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/immediate_generator.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module immediate_generator
+
+Top level modules:
+	immediate_generator
+
+} {} {}}

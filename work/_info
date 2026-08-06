@@ -1,0 +1,406 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Assignment5
+vALU
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 fc=0@zY=C:5c4AfYbBQ?L0
+I_V>DT7MBhhe4b=>DmdUoe2
+Z1 dC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project
+w1785892907
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU.v
+L0 2
+Z2 OL;L;10.6c;65
+Z3 !s108 1785908999.000000
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU.v|
+!i113 0
+Z4 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z5 tCvgOpt 0
+n@a@l@u
+vALU_Control
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 F?^IY^e80:@PnZIf:cF:G0
+ImHOCaaYb>BmW?c9NOo<n30
+R1
+w1785892871
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU_Control.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU_Control.v
+L0 2
+R2
+R3
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU_Control.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ALU_Control.v|
+!i113 0
+R4
+R5
+n@a@l@u_@control
+vBranch_Predictor
+Z6 !s110 1785909000
+!i10b 1
+!s100 joJl9176:M2oEz;D:K>KR2
+I;9]DRO_6LSjm1B0dETX6T0
+R0
+R1
+w1785894004
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Predictor.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Predictor.v
+L0 2
+R2
+r1
+!s85 0
+31
+Z7 !s108 1785909000.000000
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Predictor.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Predictor.v|
+!i113 0
+R4
+R5
+n@branch_@predictor
+vBranch_Unit
+R6
+!i10b 1
+!s100 zgZO=KQRP`4BQI8_[a@A<0
+IZLDFUghoEGZ?_:HQ^QAg^1
+R0
+R1
+w1785893835
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Unit.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Unit.v
+L0 2
+R2
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Branch_Unit.v|
+!i113 0
+R4
+R5
+n@branch_@unit
+vcontrol_unit
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 <oHX]PX;3GXWilfYK3gH[0
+ILn`B?<12WQfaj]>;aL>]`2
+R1
+w1785892794
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/control_unit.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/control_unit.v
+L0 2
+R2
+R3
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/control_unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/control_unit.v|
+!i113 0
+R4
+R5
+vData_Memory
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 e2JF[^6QgBU3SnKIe[m]02
+Ijj?1F;n32X5Fgd;[Fi_::0
+R1
+w1785908128
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Data_Memory.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Data_Memory.v
+L0 2
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Data_Memory.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Data_Memory.v|
+!i113 0
+R4
+R5
+n@data_@memory
+vEX_MEM
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 ag2l[o;3?h_4FF9beJ7M<2
+IVf`e6`0E86gEdhGDon^Xz3
+R1
+w1785893706
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/EX_MEM.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/EX_MEM.v
+L0 2
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/EX_MEM.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/EX_MEM.v|
+!i113 0
+R4
+R5
+n@e@x_@m@e@m
+vForwarding_Unit
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 o==CgCz`562AIEklJZV=a2
+Ibc;ZJ1n933V7mlF8C9YYS0
+R1
+w1785893872
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Forwarding_Unit.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Forwarding_Unit.v
+L0 2
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Forwarding_Unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Forwarding_Unit.v|
+!i113 0
+R4
+R5
+n@forwarding_@unit
+vHazard_Detection_Unit
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 lRiE@o9C17nZ1;6_>NaJa3
+I=XkmPz0K6>ZbZM9aADh2j2
+R1
+w1785893958
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Hazard_Detection_Unit.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Hazard_Detection_Unit.v
+L0 2
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Hazard_Detection_Unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Hazard_Detection_Unit.v|
+!i113 0
+R4
+R5
+n@hazard_@detection_@unit
+vID_EX
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 zgM9_j1I0_XL[[]P0R9n61
+I4PASf<_aTS>^^OKFYI43c3
+R1
+w1785893615
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ID_EX.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ID_EX.v
+L0 2
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ID_EX.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/ID_EX.v|
+!i113 0
+R4
+R5
+n@i@d_@e@x
+vIF_ID
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 20@b2aFSRgJnlg8k<HAmS0
+I72A<W^I2PEGgHLgDP7l9B2
+R1
+w1785892633
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/IF_ID.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/IF_ID.v
+L0 2
+R2
+R3
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/IF_ID.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/IF_ID.v|
+!i113 0
+R4
+R5
+n@i@f_@i@d
+vimmediate_generator
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 oHP`U0Dh;X7i9FTg4gzJA3
+If]LKefM4nklkbE]jLm2]V3
+R1
+w1785892738
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/immediate_generator.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/immediate_generator.v
+L0 2
+R2
+R3
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/immediate_generator.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/immediate_generator.v|
+!i113 0
+R4
+R5
+vInstruction_Memory
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 F;N9jBi=4N4;nAiU@8Eo[0
+IS?O9<WJP2`F[9Nf89dT[W3
+R1
+w1785910081
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Instruction_Memory.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Instruction_Memory.v
+L0 2
+R2
+!s108 1785910093.000000
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Instruction_Memory.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Instruction_Memory.v|
+!i113 0
+R4
+R5
+n@instruction_@memory
+vMEM_WB
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 >6ihaA@h>ec[3dWgO[G6g3
+I[[X;22gH>YlO0BHDFQJ@T2
+R1
+w1785893779
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/MEM_WB.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/MEM_WB.v
+L0 2
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/MEM_WB.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/MEM_WB.v|
+!i113 0
+R4
+R5
+n@m@e@m_@w@b
+vpc
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 AkNV=lnj[dJjG=PeVbCCF2
+IV8a6HSX9cVAL>XcRDISIk2
+R1
+w1785892445
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pc.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pc.v
+L0 2
+R2
+R3
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pc.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pc.v|
+!i113 0
+R4
+R5
+vPC_Adder
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 K^cV[od6ECG]:FJ@X0mVM2
+I@F2W>C0no0z[1h1KNd1e`0
+R1
+w1785892541
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/PC_Adder.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/PC_Adder.v
+L0 2
+R2
+R3
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/PC_Adder.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/PC_Adder.v|
+!i113 0
+R4
+R5
+n@p@c_@adder
+vpipeline_tb
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 4m^GNM3<Q:iZ:AU8UhjR>2
+I?]A78^@5_afY<2KgToA3c3
+R1
+w1785894113
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pipeline_tb.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pipeline_tb.v
+L0 4
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pipeline_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/pipeline_tb.v|
+!i113 0
+R4
+R5
+vPipeline_Top
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 H3I?0AGoKRh[>7aP>jHTh1
+IciB8]0G7T6XT1^n07NWAO3
+R1
+w1785906756
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Pipeline_Top.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Pipeline_Top.v
+L0 2
+R2
+R7
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Pipeline_Top.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/Pipeline_Top.v|
+!i113 0
+R4
+R5
+n@pipeline_@top
+vregister_file
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 `mEmWQK^ehb2U1VWXFjED0
+I[_XI1J;J>n5<92LQlNL9>1
+R1
+w1785892688
+8C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/register_file.v
+FC:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/register_file.v
+L0 2
+R2
+R3
+!s107 C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/register_file.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/Mohamed/Videos/DIGITAL DISIGN/Assignments/Final_Project/register_file.v|
+!i113 0
+R4
+R5
